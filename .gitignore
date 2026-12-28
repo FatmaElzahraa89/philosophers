@@ -1,0 +1,9 @@
+# Build output
+*.o
+philo
+philo_tsan
+
+# Editor / OS files
+*.swp
+.vscode/
+.DS_Store
